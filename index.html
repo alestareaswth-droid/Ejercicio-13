@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 13</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section>
+        <div class="formulario">
+            <h2>Registro de Ventas</h2>
+            <h4>Nombre del vendedor</h4>
+            <input type="text" id="vendedor">
+            <h4>Monto vendido</h4>
+            <input type="number" id="monto">
+            <h4>Porcentaje de comisión (%)</h4>
+            <input type="number" id="comision">
+            
+            <p id="mensaje" class="mensaje"></p>
+            <button id="registrar">Registrar Vendedor</button>
+        </div>
+
+        <div class="formulario">
+            <h2>RESULTADOS</h2>
+            <h4>Total ventas:</h4>
+            <label id="totalVentas">0.00</label>
+            <h4>Total comisiones:</h4>
+            <label id="totalComisiones">0.00</label>
+            <h4>Mayor venta:</h4>
+            <label id="vendedorMayor">NA</label>
+            <h4>Menor venta:</h4>
+            <label id="vendedorMenor">NA</label>
+        </div>
+    </section>
+
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Vendedor</th>
+                <th>Monto Ventas</th>
+                <th>Comisión</th>
+                <th>Total Recibido</th>
+            </tr>
+        </thead>
+        <tbody id="listaVendedores"></tbody>
+    </table>
+
+    <script src="ventasVendedores.js"></script>
+</body>
+</html>
